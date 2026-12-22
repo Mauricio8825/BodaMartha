@@ -1,7 +1,8 @@
 # Martha & Emanuel · Invitación de boda
-## Etapa 1 — versión dinámica v2 para revisión
+## Etapa 1 — versión fotorrealista v3
 - Fecha: sábado 13 de febrero de 2027, a las 19:00 (America/Chihuahua, UTC-6).
 - Paleta: negro, marfil, dorado champaña.
+- Portada con fondo fotográfico de satín, flores y anillos, y sobre de papel negro con sello de cera generado como imagen. El sobre de respaldo mantiene la animación de apertura aun si falla la imagen. Carta interior con aspecto de papel y relieve.
 - Portada de sobre interactivo con transición, partículas discretas, nombres de los padres, cuenta regresiva animada, ceremonia, calendario de febrero con descarga de evento ICS, vestimenta y RSVP.
 - Aparición progresiva de secciones, indicador de avance, botón flotante de asistencia y reproductor musical minimizable cuando se recorre la invitación. Respeta la preferencia de movimiento reducido del dispositivo.
 - Spotify: integración oficial con «Que Suerte Tenerte» (Fonseca). El usuario debe abrir el reproductor y usar Play; la reproducción completa y automática depende de Spotify, cuenta y navegador.
@@ -38,7 +39,8 @@ GitHub Pages sirve archivos estáticos: no puede, por sí solo, guardar una list
 Crear un repositorio distinto con página móvil de carga de fotos desde cámara o galería, código QR por mesa (p. ej. URL con parámetro mesa=01), galería y moderación. Usar almacenamiento de objetos privado, enlaces temporales y reglas de acceso; no usar GitHub como depósito de fotos personales. Enlazarlo mediante CONFIG.albumUrl cuando se encuentre listo. Definir tamaño máximo, permiso de descarga, consentimiento y fecha de eliminación con los novios.
 
 ## Archivos
-- index.html: invitación autónoma, estilos y lógica incluidos
+- index.html: invitación, estilos y lógica incluidos (con imágenes locales en assets/)
+- assets/: dos imágenes decorativas WebP originales generadas para el proyecto
 - registro.html: panel de confirmaciones y exportación CSV
 - schema.sql: base de datos y permisos de acceso
 - README.md: instrucciones de prueba y publicación
